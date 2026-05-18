@@ -8,8 +8,8 @@ https://github.com/user-attachments/assets/12be45b6-018d-48ff-9798-806742e53e4a
 
 ## Tech Stack
 
-**Android:** Java, MVVM, LiveData, Retrofit2, Glide, Material Design  
-**Backend:** Spring Boot 4, Spring Data JPA, Spring Security Crypto  
+**Android:** Java, Retrofit, XML
+**Backend:** Spring Boot
 **Database:** PostgreSQL  
 **External API:** Google Places API  
 **Build:** Gradle (Android), Maven (Backend)
